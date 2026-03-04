@@ -34,9 +34,9 @@ class Settings:
     MEDIAPIPE_MIN_TRACKING_CONFIDENCE = float(os.getenv("MEDIAPIPE_TRACKING_CONF", "0.5"))
     
     # Processing Settings
-    MAX_FRAME_WIDTH = int(os.getenv("MAX_FRAME_WIDTH", "1280"))
-    MAX_FRAME_HEIGHT = int(os.getenv("MAX_FRAME_HEIGHT", "720"))
-    FRAME_BUFFER_SIZE = int(os.getenv("FRAME_BUFFER_SIZE", "10"))
+    MAX_FRAME_WIDTH = int(os.getenv("MAX_FRAME_WIDTH", "480"))     # Reduced from 1280
+    MAX_FRAME_HEIGHT = int(os.getenv("MAX_FRAME_HEIGHT", "360"))   # Reduced from 720
+    FRAME_BUFFER_SIZE = int(os.getenv("FRAME_BUFFER_SIZE", "3"))
     
     # Smoothing Settings
     EMA_ALPHA = float(os.getenv("EMA_ALPHA", "0.3"))  # Exponential moving average factor
